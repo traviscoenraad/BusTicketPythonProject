@@ -5,9 +5,9 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 
 <ul>
   <li><strong>Use Case 1</strong>
-  <p>Display a welcome message
-    Display a list of options 
-    I will store my options as a list of strings</p></li>
+  <p>Display a welcome message</p>
+  <p>Display a list of options</p>
+  <p> I will store my options as a list of strings</p></li>
 </ul>
 <strong>Admin</strong>
 
