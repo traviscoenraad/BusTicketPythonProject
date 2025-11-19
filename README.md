@@ -17,7 +17,7 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <li><strong>Use Case 2</strong>
   <p>Read the file</p>
   <p>Pick Categories and add them to a list</p>
-  <p>Display the file and categories chosen</p></li>
+  <p>Display the information</p></li>
 </ul>
 
 <strong>Admin</strong>
