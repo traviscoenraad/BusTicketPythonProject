@@ -11,7 +11,7 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Display the option chosen</p></li>
 </ul>
 
-<strong>CategoryClass.py</storng>
+<strong>CategoryClass.py</strong>
 
 <ul>
   <li><strong>Use Case 2</strong>
