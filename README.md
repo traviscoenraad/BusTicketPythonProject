@@ -1,7 +1,7 @@
 # BusTicketPythonProject
 A user interface for the NCTX bus ticketing system using data from a CSV file
 
-<strong>Main</strong>
+<strong>Main.py</strong>
 
 <ul>
   <li><strong>Use Case 1</strong>
@@ -10,6 +10,19 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p> I will store my options as a list of strings</p>
   <p>Display the option chosen</p></li>
 </ul>
+
+<strong>CategoryClass.py</strong>
+
+<img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
+
+<ul>
+  <li><strong>Use Case 2</strong>
+  <p>Created a Category Class with constructor and getters. Made a Class Diagram.</p>
+  <p>Wrote code to read the csv file.</p>
+  <p>Pick Categories and add them to 2 different lists.</p>
+  <p>Display the information. CategoryList will display the title of the tickets. CategoryObjectList will display the title and description of the tickets.</p></li>
+</ul>
+
 <strong>Admin</strong>
 
 <strong>Customer</strong>
