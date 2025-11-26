@@ -22,9 +22,6 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Display the information</p></li>
 </ul>
 
-Completed Use Case 2
-I made categoryclass.py and created a class inside it that has a constructor and getters
-I read the file and display the information I want to display
 <strong>Admin</strong>
 
 <strong>Customer</strong>
