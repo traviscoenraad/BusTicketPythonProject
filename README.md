@@ -13,6 +13,8 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 
 <strong>CategoryClass.py</strong>
 
+<img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
+
 <ul>
   <li><strong>Use Case 2</strong>
   <p>Read the file</p>
