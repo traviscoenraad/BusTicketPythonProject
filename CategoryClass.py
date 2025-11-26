@@ -1,20 +1,20 @@
 #Category Class
 
 #Creating a class
-class category:
+class Category:
     #Creatig a constructor
-    def __init__(this,code,title,desc):
-        this.title = title
-        this.code = code
-        this.description = desc
+    def __init__(self,code,title,desc):
+        self.__title = title
+        self.__code = code
+        self.__description = desc
         
     #Defining getters for each variable
-    def getCode(this):
-        return this.code
-    def getTitle(this):
-        return this.title
-    def getDescription(this):
-        return this.description
+    def getCode(self):
+        return self.__code
+    def getTitle(self):
+        return self.__title
+    def getDescription(self):
+        return self.__description
 
 """
 I have a number of things I have already done so in progress in my project
@@ -42,7 +42,7 @@ with open('mobile_products.csv', mode = 'r') as file:
             #If not in the list we add it to the list
             categoryList.append(lines["category_title"])
             #Creating a variable that uses the class to organize the way the information is displayed
-            thisCat = category(code,lines["category_title"],lines["category_description"])
+            thisCat = Category(code,lines["category_title"],lines["category_description"])
             #Adding the variable to the list
             categoryObjectList.append(thisCat)
             code += 1
