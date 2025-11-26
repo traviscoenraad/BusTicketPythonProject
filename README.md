@@ -17,9 +17,10 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 
 <ul>
   <li><strong>Use Case 2</strong>
+  <p>Created a Category Class with constructor and getters. Made a Class Diagram.</p>
   <p>Read the file</p>
-  <p>Pick Categories and add them to a list</p>
-  <p>Display the information</p></li>
+  <p>Pick Categories and add them to 2 different lists.</p>
+  <p>Display the information. CategoryList will display the title of the tickets. CategoryObjectList will display the title and description of the tickets.</p></li>
 </ul>
 
 <strong>Admin</strong>
