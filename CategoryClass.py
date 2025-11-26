@@ -3,10 +3,10 @@
 #Creating a class
 class Category:
     #Creatig a constructor
-    def __init__(self,code,title,desc):
-        self.__title = title
+    def __init__(self,code,title,description):
         self.__code = code
-        self.__description = desc
+        self.__title = title
+        self.__description = description
         
     #Defining getters for each variable
     def getCode(self):
@@ -41,13 +41,16 @@ with open('mobile_products.csv', mode = 'r') as file:
             
             #If not in the list we add it to the list
             categoryList.append(lines["category_title"])
+            
             #Creating a variable that uses the class to organize the way the information is displayed
             thisCat = Category(code,lines["category_title"],lines["category_description"])
+            
             #Adding the variable to the list
             categoryObjectList.append(thisCat)
             code += 1
             
 #Now we loop the data we want from the list
 for data in categoryObjectList:
+    
     #printing the information we want
-    print(data.getCode(), " ",data.getDescription())
+    print(data.getCode(), " ", data.getTitle(), " ", data.getDescription())
