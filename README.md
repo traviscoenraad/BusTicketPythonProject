@@ -38,3 +38,11 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 <strong>Admin</strong>
 
 <strong>Customer</strong>
+
+Completed most of Use Case 3
+I moved all the code into its relevant files
+created a FileHandler.py to handle all file reading and writing
+made a try except for my file reader 
+succesfully created a function in filehandler.py to read the file which I call into my main.py to display the tickets 
+
+I still have to do the file writer code in filehandler.py to write to its own csv file to display the customers ticket purchase history
