@@ -29,7 +29,10 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Adding a try except for the file reader in Category Class to make sure that if the file is not found there will be an error message.</p>
   <p>Create a new file called FileHandler.py to handle all file reading and writing</p>
   <p>Move the csv file reader code from CategoryClass.py to FileHandler.py file.</p>
-  <p>write code to write to a new csv file to display the details of previous tickets/history to show the customer the tickets they bought before.</p></li>
+  <p>write code to write to a new csv file to display the details of previous tickets/history to show the customer the tickets they bought before.</p>
+  <p>I will move the categoryList and categoryObjectList to my main.py</p>
+  <p>Create a loadCategories function in FileHandler.py to handle the file reading</p>
+  <p>I will then import FileHandler.py into the main.py so that I can use the loadCategories function.</p></li>
 </ul>
 
 <strong>Admin</strong>
