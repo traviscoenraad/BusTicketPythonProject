@@ -33,3 +33,33 @@ def loadCategories(categoryList, categoryObjectList):
     except FileNotFoundError:
         print("File 'mobile_products.csv' not found.")
 
+
+#Create a function to write to its own file
+def writeTheData(listOfBuys):
+    with open('buyList.csv', 'w', newline='') as file:
+        fieldnames = ['ticket', 'price']
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
+        
+        #Writes headers
+        writer,writeheader()
+
+        #Writes all rows at once
+        writer.writerows(listOfBuys)
+    file.close()
+
+#Create function to read the file that we just created
+def ReadBuyList(list1):
+    try:
+        count = 0
+        with open('buyList.csv', newline ='') as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                
+                #Print(row['ticket'],row['price'])
+                list1.append({'ticket':row['ticket'],'price':row['price']})
+        f.close()
+    except:
+        print("No file yet")
+
+    #Print (list1)
+    return list1
