@@ -1,0 +1,66 @@
+#File Handler
+
+#import Category Class
+from CategoryClass import Category
+
+#Importing csv file
+import csv
+
+#Create a function for the file reader code
+def loadCategories(categoryList, categoryObjectList):
+    
+    code = 0
+    
+    try:
+        with open('mobile_products.csv', mode = 'r') as file:
+            csvFile = csv.DictReader(file)
+            #Loops the file
+            for lines in csvFile:
+
+                #Checks if category_title is in the list created
+                if lines["category_title"] not in categoryList:
+
+                    #If not in the list we add it to the list
+                    categoryList.append(lines["category_title"])
+            
+                    #Creating a variable that uses the class to organize the way the information is displayed
+                    thisCat = Category(code,lines["category_title"],lines["category_description"])
+            
+                    #Adding the variable to the list
+                    categoryObjectList.append(thisCat)
+                    code += 1
+            
+    except FileNotFoundError:
+        print("File 'mobile_products.csv' not found.")
+
+
+#Create a function to write to its own file
+def writeTheData(listOfBuys):
+    with open('buyList.csv', 'w', newline='') as file:
+        fieldnames = ['ticket', 'price']
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
+        
+        #Writes headers
+        writer.writeheader()
+
+        #Writes all rows at once
+        writer.writerows(listOfBuys)
+        print("Purchased data saved to buyList.csv")
+    
+
+#Create function to read the file that we just created
+def ReadBuyList(list1):
+    try:
+        count = 0
+        with open('buyList.csv', newline ='') as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                
+                #Print(row['ticket'],row['price'])
+                list1.append({'ticket':row['ticket'],'price':row['price']})
+        
+    except:
+        print("No file yet")
+
+    #Print (list1)
+    return list1
