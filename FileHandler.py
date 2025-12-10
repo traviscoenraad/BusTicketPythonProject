@@ -41,11 +41,12 @@ def writeTheData(listOfBuys):
         writer = csv.DictWriter(file, fieldnames=fieldnames)
         
         #Writes headers
-        writer,writeheader()
+        writer.writeheader()
 
         #Writes all rows at once
         writer.writerows(listOfBuys)
-    file.close()
+        print("Purchased data saved to buyList.csv")
+    
 
 #Create function to read the file that we just created
 def ReadBuyList(list1):
@@ -57,7 +58,7 @@ def ReadBuyList(list1):
                 
                 #Print(row['ticket'],row['price'])
                 list1.append({'ticket':row['ticket'],'price':row['price']})
-        f.close()
+        
     except:
         print("No file yet")
 
