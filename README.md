@@ -30,9 +30,8 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 <ul>
   <li><strong>Use Case 4</strong>
   <p>The plan is to create a TopUpClass.py</p>
-  <p>Then make varibales getter setters and a constructor</p>
+  <p>Then make varibales getters and a constructor</p>
   <p>Create a function in file handler to read from the csv and load the data we need for top ups</p>
-  <p>then finally store the updated prices in a list so that we never edit the original csv</p>
   <p>I also store the price in pounds not pence</p></li>
 </ul>
 
