@@ -1,0 +1,36 @@
+#TopUpClass
+
+#Creating a class
+class TopUp:
+
+    #Creating a constructor
+    def __init__(self,code,title,description,price,categoryTitle,entitlementType,entitlementUnit,entitlementValue,passenger):
+        self.__code = code
+        self.__title= title
+        self.__description = description
+        self.__price = float(price)
+        self.__categoryTitle = categoryTitle
+        self.__entitlementType = entitlementType
+        self.__entitlementUnit = entitlementUnit
+        self.__entitlementValue = entitlementValue
+        self.__passenger = passengerType
+
+    #Defining getters 
+    def getCode(self):
+        return self.__code
+    def getTitle(self):
+        return self.__title
+    def getDescription(self):
+        return self.__description
+    def getPrice(self):
+        return self.__price
+    def getCategoryTitle(self):
+        return self.__categoryTitle
+    def getEntitlementType(self):
+        return self.__entitlementType
+    def getEntitlementUnit(self):
+        return self.__entitlementUnit
+    def getEntitlementValue(self):
+        return self.__entitlementValue
+    def getPassengerType(self):
+        return self.__passengerType

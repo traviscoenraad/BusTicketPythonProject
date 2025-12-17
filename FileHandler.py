@@ -3,6 +3,9 @@
 #import Category Class
 from CategoryClass import Category
 
+#import TopUp Class
+from TopUpClass import TopUp
+
 #Importing csv file
 import csv
 
@@ -64,3 +67,31 @@ def ReadBuyList(list1):
 
     #Print (list1)
     return list1
+
+#Creating a function to read the file
+def loadTopUps(topUpList, topUpObjectList):
+
+    code = 0
+
+    try:
+        with open('mobile_products.csv', mode = 'r') as file:
+            csvFile = csv.DictReader(file)
+
+            #loops the file
+            for lines in csvFile:
+
+                #Checks if topup_title is in the list created
+                if lines["topup_title"] not in topUpList:
+
+                    #If not in the list we add it to the list
+                    topUpList.append(lines["topup_title"])
+
+                    #Creating a variable that uses the class to organise the way the information is displayed
+                    thisTop = TopUp(code, lines["topup_title"], lines["topup_description"], float(lines["topup_price_in_pence"])/100, lines["category_title"], lines["topup_entitlement_type"], lines["topup_entitlement_unit"], lines["topup_entitlement_value"], lines["topup_passenger_class_name"])
+
+                    #Adding the variable to the lsit
+                    topUpObjectList.append(thisTop)
+                    code+=1
+        
+    except FileNotFoundError:
+        print("File 'mobile_products.csv' not found.")
