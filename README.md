@@ -25,7 +25,7 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 
 <strong>TopUpClass.py</strong>
 
-<p>class diagram</p>
+<img width="487" alt="TopUp Class Diagram" src="" />
 
 <ul>
   <li><strong>Use Case 4</strong>
