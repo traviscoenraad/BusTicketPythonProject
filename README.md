@@ -23,6 +23,18 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Display the information. CategoryList will display the title of the tickets. CategoryObjectList will display the title and description of the tickets.</p></li>
 </ul>
 
+<strong>TopUpClass.py</strong>
+
+<img width="380" alt="TopUp Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/327b784f-b305-456e-b6b6-9247fc5adc0f" />
+
+<ul>
+  <li><strong>Use Case 4</strong>
+  <p>The plan is to create a TopUpClass.py</p>
+  <p>Then make varibales getters and a constructor</p>
+  <p>Create a function in file handler to read from the csv and load the data we need for top ups</p>
+  <p>I also store the price in pounds not pence</p></li>
+</ul>
+
 <strong>FileHandler.py</strong>
 <ul>
   <li><strong>Use Case 3</strong>
