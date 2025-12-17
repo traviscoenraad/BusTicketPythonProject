@@ -1,14 +1,19 @@
 #main
 
 #import Filehanlder.py to use the file reader function
-from FileHandler import loadCategories, writeTheData, ReadBuyList
+from FileHandler import loadCategories, writeTheData, ReadBuyList, loadTopUps
 
 #Create lists
 categoryList = []
 categoryObjectList = []
+topUpList = []
+topUpObjectList = []
 
 #Load the categories from the csv file
 loadCategories(categoryList, categoryObjectList)
+
+#Load the topUps from the csv file
+loadTopUps(topUpList, topUpObjectList)
 
 #Display categories
 print("/nCategories")
@@ -18,6 +23,12 @@ for data in categoryObjectList:
     
     #printing the information we want
     print(data.getCode(), data.getTitle(), data.getDescription())
+
+#Now loop the data for the topUp list
+for data in topUpObjectList:
+
+    #printing the information
+    print(data.getCode(), data.getTitle(), data.getDescription(), data.getPrice(), data.getCategoryTitle(), data.getEntitlementType(), data.getEntitlementUnit(), data.getEntitlementValue(), data.getPassengerType())
     
 #Making a list
 options = ["0 choose a ticket type: ", "1 List the types: "]
