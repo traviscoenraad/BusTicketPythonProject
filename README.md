@@ -1,8 +1,6 @@
 # BusTicketPythonProject
 A user interface for the NCTX bus ticketing system using data from a CSV file
 
-<strong>Main.py</strong>
-
 <ul>
   <li><strong>Use Case 1</strong>
   <p>Display a welcome message</p>
@@ -38,6 +36,13 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>I also store the price in pounds not pence</p></li>
 </ul>
 
+<ul>
+  <li><strong>Use Case 5</strong>
+  <p>Creating a Category function in the main.py for the menu</p>
+  <p>Creating a function for the top-up in main.py for the menu</p>
+  <p>Making a purchase function for the user to purchase the top up</p>
+</ul>
+
 <strong>CategoryClass.py</strong>
 
 <img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
@@ -45,10 +50,3 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 <strong>TopUpClass.py</strong>
 
 <img width="380" alt="TopUp Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/327b784f-b305-456e-b6b6-9247fc5adc0f" />
-
-<strong>FileHandler.py</strong>
-
-<strong>Admin</strong>
-
-<strong>Customer</strong>
-
