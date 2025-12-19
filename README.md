@@ -11,10 +11,6 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Display the option chosen</p></li>
 </ul>
 
-<strong>CategoryClass.py</strong>
-
-<img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
-
 <ul>
   <li><strong>Use Case 2</strong>
   <p>Created a Category Class with constructor and getters. Made a Class Diagram.</p>
@@ -23,19 +19,6 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Display the information. CategoryList will display the title of the tickets. CategoryObjectList will display the title and description of the tickets.</p></li>
 </ul>
 
-<strong>TopUpClass.py</strong>
-
-<img width="380" alt="TopUp Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/327b784f-b305-456e-b6b6-9247fc5adc0f" />
-
-<ul>
-  <li><strong>Use Case 4</strong>
-  <p>The plan is to create a TopUpClass.py</p>
-  <p>Then make varibales getters and a constructor</p>
-  <p>Create a function in file handler to read from the csv and load the data we need for top ups</p>
-  <p>I also store the price in pounds not pence</p></li>
-</ul>
-
-<strong>FileHandler.py</strong>
 <ul>
   <li><strong>Use Case 3</strong>
   <p>Adding a try except for the file reader in Category Class to make sure that if the file is not found there will be an error message.</p>
@@ -46,6 +29,24 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Create a loadCategories function in FileHandler.py to handle the file reading</p>
   <p>I will then import FileHandler.py into the main.py so that I can use the loadCategories function.</p></li>
 </ul>
+
+<ul>
+  <li><strong>Use Case 4</strong>
+  <p>The plan is to create a TopUpClass.py</p>
+  <p>Then make varibales getters and a constructor</p>
+  <p>Create a function in file handler to read from the csv and load the data we need for top ups</p>
+  <p>I also store the price in pounds not pence</p></li>
+</ul>
+
+<strong>CategoryClass.py</strong>
+
+<img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
+
+<strong>TopUpClass.py</strong>
+
+<img width="380" alt="TopUp Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/327b784f-b305-456e-b6b6-9247fc5adc0f" />
+
+<strong>FileHandler.py</strong>
 
 <strong>Admin</strong>
 
