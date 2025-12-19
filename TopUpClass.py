@@ -4,7 +4,7 @@
 class TopUp:
 
     #Creating a constructor
-    def __init__(self,code,title,description,price,categoryTitle,entitlementType,entitlementUnit,entitlementValue,passenger):
+    def __init__(self,code,title,description,price,categoryTitle,entitlementType,entitlementUnit,entitlementValue,passengerType):
         self.__code = code
         self.__title= title
         self.__description = description
@@ -13,7 +13,7 @@ class TopUp:
         self.__entitlementType = entitlementType
         self.__entitlementUnit = entitlementUnit
         self.__entitlementValue = entitlementValue
-        self.__passenger = passengerType
+        self.__passengerType = passengerType
 
     #Defining getters 
     def getCode(self):
