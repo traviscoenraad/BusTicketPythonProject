@@ -62,8 +62,8 @@ def ReadBuyList(list1):
                 #Print(row['ticket'],row['price'])
                 list1.append({'ticket':row['ticket'],'price':row['price']})
         
-    except:
-        print("No file yet")
+    except FileNotFoundError:
+        print("No file found")
 
     #Print (list1)
     return list1

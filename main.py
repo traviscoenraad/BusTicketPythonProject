@@ -15,53 +15,69 @@ loadCategories(categoryList, categoryObjectList)
 #Load the topUps from the csv file
 loadTopUps(topUpList, topUpObjectList)
 
-#Display categories
-print("/nCategories")
-
-#Now we loop the data we want from the list
-for data in categoryObjectList:
-    
-    #printing the information we want
-    print(data.getCode(), data.getTitle(), data.getDescription())
-
-#Now loop the data for the topUp list
-for data in topUpObjectList:
-
-    #printing the information
-    print(data.getCode(), data.getTitle(), data.getDescription(), data.getPrice(), data.getCategoryTitle(), data.getEntitlementType(), data.getEntitlementUnit(), data.getEntitlementValue(), data.getPassengerType())
-    
-#Making a list
-options = ["0 choose a ticket type: ", "1 List the types: "]
-
 #Instructions and welcome message
 instructions = """
 Welcome to the NCTX Bus Ticket Application
 Pick one of the following options
 Enter the Option Number
 """
+
 print(instructions)
 
-#Making a for loop to run the options
-for option in options:
-    print(option)
+#Creating a function for when the category is chosen for the menu
+def chooseCategory(categoryObjectList):
+    print("\nChoose a ticket category:\n" )
+    for cat in categoryObjectList:
+        print(cat.getCode(), cat.getTitle())
 
-print()
+    try:
+        choice = int(input("\nEnter the category number: "))
+        return categoryObjectList[choice]
+    except ValueError:
+        print("Invalid number")
+        return None
 
-#Making an Error Handling Improvement
-try:
-    #Creating an input variable
-    choice = int(input("Enter your choice "))
-    print("You chose ", options[choice])
-except (ValueError, IndexError):
-    print("Enter a valid option number")
+#Creating a function to show the Top-ups in the menu for the chosen category
+def showTopUpsForCategory(category, topUpObjectList):
+    
+    #Creating a list to hold all the information
+    matching = []
 
+    print("\nAvailable Top-Ups:\n")
+    
+    code = 0
+    
+    for top in topUpObjectList:
 
-#testing the file writer code
-testPurchases = [{"ticket": "Adult Day", "price": "5.00"},{"ticket": "Group Ticket", "price": "10.00"}]
+        #Creating an if statement that states if the cateogry title in the top varibale equals the category title in the category class then it should display the top-ups avaialable for that category
+        if top.getCategoryTitle() == category.getTitle():
+            print(code, top.getTitle(), "£", top.getPrice(), "\nType: ", top.getEntitlementType(), "Duration: ", top.getEntitlementValue(), top.getEntitlementUnit(), "\n")
 
-#writing data to file
-writeTheData(testPurchases)
+            #Adding the top-ups to a list
+            matching.append(top)
+            code += 1
+            
+    return matching
 
-purchaseHistory = []
-ReadBuyList(purchaseHistory)
-print(purchaseHistory)
+#Creating a function to purhcase the top ups
+def purchaseTopUp(topUps):
+    try:
+        choice = int(input("\nChoose a Top-Up number: "))
+        selected = topUps[choice]
+        print("\nYou selected: ", selected.getTitle(), "£", selected.getPrice())
+        return {"ticket": selected.getTitle(), "price": f"{selected.getPrice():.2f}"}
+    except ValueError:
+        print("Invalid selection")
+        return None
+
+selectedCategory = chooseCategory(categoryObjectList)
+
+if selectedCategory:
+    topUps = showTopUpsForCategory(selectedCategory, topUpObjectList)
+    purchase = purchaseTopUp(topUps)
+
+    if purchase:
+        purchaseHistory = []
+        ReadBuyList(purchaseHistory)
+        purchaseHistory.append(purchase)
+        writeTheData(purchaseHistory)
