@@ -50,6 +50,12 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Call the functions from MenuFunctions.py into main.py</p>
 </ul>
 
+<ul>
+  <li><strong>Use Case 7</strong>
+  <p>the user will be able to view a list of prevoiusly bought tickets</p>
+  <p>the user will be able to safely exit the application when done using it</p>
+</ul>
+
 <strong>CategoryClass.py</strong>
 
 <img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
