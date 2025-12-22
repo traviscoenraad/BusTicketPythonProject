@@ -44,22 +44,27 @@ def showTopUpsForCategory(category, topUpObjectList):
     matching = []
 
     print("\nAvailable Top-Ups:\n")
+    
+    code = 0
+    
     for top in topUpObjectList:
 
         #Creating an if statement that states if the cateogry title in the top varibale equals the category title in the category class then it should display the top-ups avaialable for that category
         if top.getCategoryTitle() == category.getTitle():
-            print(top.getCode(),top.getTitle(), "£", top.getPrice(), "\nType: ", top.getEntitlementType(), "Duration: ", top.getEntitlementValue(), top.getEntitlementUnit(), "\n")
+            print(code, top.getTitle(), "£", top.getPrice(), "\nType: ", top.getEntitlementType(), "Duration: ", top.getEntitlementValue(), top.getEntitlementUnit(), "\n")
 
             #Adding the top-ups to a list
             matching.append(top)
+            code += 1
+            
     return matching
 
 #Creating a function to purhcase the top ups
 def purchaseTopUp(topUps):
     try:
-        choice = int(input("Choose a Top-Up number: "))
+        choice = int(input("\nChoose a Top-Up number: "))
         selected = topUps[choice]
-        print("You selected: ", selected.getTitle(), "£", selected.getPrice())
+        print("\nYou selected: ", selected.getTitle(), "£", selected.getPrice())
         return {"ticket": selected.getTitle(), "price": f"{selected.getPrice():.2f}"}
     except ValueError:
         print("Invalid selection")
