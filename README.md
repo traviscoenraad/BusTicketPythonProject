@@ -43,6 +43,13 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>Making a purchase function for the user to purchase the top up</p>
 </ul>
 
+<ul>
+  <li><strong>Use Case 6</strong>
+  <p>Create a while loop to allow the user to purhcase multiple tickets instead of one and then having to run the program again</p>
+  <p>Move all functions in main.py into its own file module called MenuFunctions.py</p>
+  <p>Call the functions from MenuFunctions.py into main.py</p>
+</ul>
+
 <strong>CategoryClass.py</strong>
 
 <img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
