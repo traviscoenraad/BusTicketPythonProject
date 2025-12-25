@@ -46,3 +46,22 @@ def purchaseTopUp(topUps):
         print("Invalid selection")
         return None
 
+#Creatinf a function to show purchase history
+def showPurchaseHistory(purchaseHistory):
+    print("\nPurchase History:\n")
+
+    #if the no purchases was made
+    if not purchaseHistory:
+        print("No purchases were made yet.\n")
+        return
+
+    #Adding a varibale to calculate the total amount spent by the customer
+    total = 0.0
+
+    for purchase in purchaseHistory:
+        price = float(purchase["price"])
+        total += price
+        print(purchase["ticket"], "£", purchase["price"])
+    print("\nTotal amount spent: £", total)
+        
+

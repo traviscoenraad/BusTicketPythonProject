@@ -4,7 +4,7 @@
 from FileHandler import loadCategories, writeTheData, ReadBuyList, loadTopUps
 
 #import MenuFunctions.py to use the file reader function
-from MenuFunctions import chooseCategory, showTopUpsForCategory, purchaseTopUp
+from MenuFunctions import chooseCategory, showTopUpsForCategory, purchaseTopUp, showPurchaseHistory
 
 #Create lists
 categoryList = []
@@ -30,24 +30,40 @@ print(instructions)
 purchaseHistory = []
 ReadBuyList(purchaseHistory)
 
-#A while loop that will loop so the user can purchase multiple tickets at once
+#A while loop that will loop that will create a menu interface
 while True:
-    selectedCategory = chooseCategory(categoryObjectList)
 
-    if not selectedCategory:
-        break
+    print("\nMain Menu")
+    print("1 Buy a ticket")
+    print("2 View purchase history")
+    print("3 Exit")
 
-    topUps = showTopUpsForCategory(selectedCategory, topUpObjectList)
-    purchase = purchaseTopUp(topUps)
+    try:
+        option = int(input("\nEnter your choice: "))
+    except ValueError:
+        print("Please enter a valid number")
+        continue
 
+    if option == 1:
+        selectedCategory = chooseCategory(categoryObjectList)
 
-    if purchase:
-        purchaseHistory.append(purchase)
-        writeTheData(purchaseHistory)
+        if not selectedCategory:
+            continue
 
-    #Asking an input to keep the loop going or possibly ending it
-    response = input("\nDo you want to buy another ticket? 'y' or 'n': ").lower()
+        topUps = showTopUpsForCategory(selectedCategory, topUpObjectList)
+        purchase = purchaseTopUp(topUps)
 
-    if response != "y":
+        if purchase:
+            purchaseHistory.append(purchase)
+            writeTheData(purchaseHistory)
+
+    elif option == 2:
+        
+        showPurchaseHistory(purchaseHistory)
+
+    elif option == 3:
+
         print("\nThank you for using the NCTX Bus Ticket Application")
         break
+
+ 
