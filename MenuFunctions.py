@@ -55,7 +55,13 @@ def showPurchaseHistory(purchaseHistory):
         print("No purchases were made yet.\n")
         return
 
+    #Adding a varibale to calculate the total amount spent by the customer
+    total = 0.0
+
     for purchase in purchaseHistory:
+        price = float(purchase["price"])
+        total += price
         print(purchase["ticket"], "£", purchase["price"])
-        print()
+    print("\nTotal amount spent: £", total)
+        
 

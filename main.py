@@ -63,7 +63,7 @@ while True:
 
     elif option == 3:
 
-        print("/Thank you for using the NCTX Bus Ticket Application")
+        print("\nThank you for using the NCTX Bus Ticket Application")
         break
 
  
