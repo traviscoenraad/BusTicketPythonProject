@@ -52,8 +52,9 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
 
 <ul>
   <li><strong>Use Case 7</strong>
-  <p>the user will be able to view a list of prevoiusly bought tickets</p>
-  <p>the user will be able to safely exit the application when done using it</p>
+  <p>The user will be able to view a list of prevoiusly bought tickets</p>
+  <p>The user will be able to safely exit the application when done using it</p>
+  <p>The user will be able to view their total amount spent</p>
 </ul>
 
 <strong>CategoryClass.py</strong>
