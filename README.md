@@ -20,59 +20,38 @@
 
 # Use Cases
 <ul>
-  <li><strong>Use Case 1</strong>
-  <p>Display a welcome message</p>
-  <p>Display a list of options</p>
-  <p> I will store my options as a list of strings</p>
-  <p>Display the option chosen</p></li>
+  <li><strong>Use Case 1: Start Program</strong>
+  <p>The system displays a welcome message and a menu containing options to buy a ticket view purchase history or exit the program.</p></li>
 </ul>
 
 <ul>
-  <li><strong>Use Case 2</strong>
-  <p>Created a Category Class with constructor and getters. Made a Class Diagram.</p>
-  <p>Wrote code to read the csv file.</p>
-  <p>Pick Categories and add them to 2 different lists.</p>
-  <p>Display the information. CategoryList will display the title of the tickets. CategoryObjectList will display the title and description of the tickets.</p></li>
+  <li><strong>Use Case 2: Load Ticket Data</strong>
+  <p>The system reads the ticket categories and top-up data from a CSV file using dictionary-based reader. If the file is missing an error message will be displayed.</p></li>
 </ul>
 
 <ul>
-  <li><strong>Use Case 3</strong>
-  <p>Adding a try except for the file reader in Category Class to make sure that if the file is not found there will be an error message.</p>
-  <p>Create a new file called FileHandler.py to handle all file reading and writing</p>
-  <p>Move the csv file reader code from CategoryClass.py to FileHandler.py file.</p>
-  <p>write code to write to a new csv file to display the details of previous tickets/history to show the customer the tickets they bought before.</p>
-  <p>I will move the categoryList and categoryObjectList to my main.py</p>
-  <p>Create a loadCategories function in FileHandler.py to handle the file reading</p>
-  <p>I will then import FileHandler.py into the main.py so that I can use the loadCategories function.</p></li>
+  <li><strong>Use Case 3: View Ticket Categories</strong>
+  <p>The user selects an option to buy a ticket. The system will then display a list of available ticket categories and ask the user to choose one.</p>/li>
 </ul>
 
 <ul>
-  <li><strong>Use Case 4</strong>
-  <p>The plan is to create a TopUpClass.py</p>
-  <p>Then make varibales getters and a constructor</p>
-  <p>Create a function in file handler to read from the csv and load the data we need for top ups</p>
-  <p>I also store the price in pounds not pence</p></li>
+  <li><strong>Use Case 4: View Top-Up Options</strong>
+  <p>After selecting a category, the system will then display all available top-up options for that category. This includes price and entitlement details.</p>/li>
 </ul>
 
 <ul>
-  <li><strong>Use Case 5</strong>
-  <p>Creating a Category function in the main.py for the menu</p>
-  <p>Creating a function for the top-up in main.py for the menu</p>
-  <p>Making a purchase function for the user to purchase the top up</p>
+  <li><strong>Use Case 5: Purchase Ticket</strong>
+  <p>The user selects a top-up option to purchase and then the system records the purchase and writes it to a CSV file.</p></li>
 </ul>
 
 <ul>
-  <li><strong>Use Case 6</strong>
-  <p>Create a while loop to allow the user to purhcase multiple tickets instead of one and then having to run the program again</p>
-  <p>Move all functions in main.py into its own file module called MenuFunctions.py</p>
-  <p>Call the functions from MenuFunctions.py into main.py</p>
+  <li><strong>Use Case 6: View Purchase History</strong>
+    <p>The user selects the option to view their previous purchases. The system displays all past purchases and the total amount spent.</p></li>
 </ul>
 
 <ul>
-  <li><strong>Use Case 7</strong>
-  <p>The user will be able to view a list of prevoiusly bought tickets</p>
-  <p>The user will be able to safely exit the application when done using it</p>
-  <p>The user will be able to view their total amount spent</p>
+  <li><strong>Use Case 7: Exit Program</strong>
+  <p>The user selects the exit option and the system terminates.</p></li>
 </ul>
 
 # Class Diaagrams
