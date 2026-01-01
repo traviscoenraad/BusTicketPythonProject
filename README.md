@@ -1,6 +1,24 @@
 # BusTicketPythonProject
-A user interface for the NCTX bus ticketing system using data from a CSV file
 
+# Overview
+<p>This project is a Bus ticket purchasing system developed in Python. It provides a menu-based interface that allows the user to view ticket categories, explore available top-up options, purchase tickets and review previous purchases.</p>
+<p>This system reads ticket data from a CSV file and stores purchase history in a separate CSV file.</p>
+
+# Program structure
+<ul>
+  <p>main.py
+  Controls the program flow and user interaction.</p>
+  <p>CategoryClass.py
+  Defines the Category class used to represent ticket categories.</p>
+  <p>TopUpClass.py
+  Defines the TopUp class used to represent ticket top-up options.</p>
+  <p>FileHandler.py
+  Handles all file input and output. This includes reading from the main CSV file and writing/reading the purchase history to its own CSV file.</p>
+  <p>MenuFunctions.py
+  Contains functions related to displaying the menu and handling the user selection.</p>
+</ul>
+
+# Use Cases
 <ul>
   <li><strong>Use Case 1</strong>
   <p>Display a welcome message</p>
@@ -57,6 +75,7 @@ A user interface for the NCTX bus ticketing system using data from a CSV file
   <p>The user will be able to view their total amount spent</p>
 </ul>
 
+# Class Diaagrams
 <strong>CategoryClass.py</strong>
 
 <img width="487" alt="Category Class Diagram" src="https://olympus.ntu.ac.uk/user-attachments/assets/ad59ccde-86f0-46b7-a956-9e9b280c4819" />
