@@ -6,16 +6,16 @@
 
 # Program structure
 <ul>
-  <p>main.py
-  Controls the program flow and user interaction.</p>
-  <p>CategoryClass.py
-  Defines the Category class used to represent ticket categories.</p>
-  <p>TopUpClass.py
-  Defines the TopUp class used to represent ticket top-up options.</p>
-  <p>FileHandler.py
-  Handles all file input and output. This includes reading from the main CSV file and writing/reading the purchase history to its own CSV file.</p>
-  <p>MenuFunctions.py
-  Contains functions related to displaying the menu and handling the user selection.</p>
+  <p>main.py</p>
+  <p>Controls the program flow and user interaction.</p>
+  <p>CategoryClass.py</p>
+  <p>Defines the Category class used to represent ticket categories.</p>
+  <p>TopUpClass.py</p>
+  <p>Defines the TopUp class used to represent ticket top-up options.</p>
+  <p>FileHandler.py</p>
+  <p>Handles all file input and output. This includes reading from the main CSV file and writing/reading the purchase history to its own CSV file.</p>
+  <p>MenuFunctions.py</p>
+  <p>Contains functions related to displaying the menu and handling the user selection.</p>
 </ul>
 
 # Use Cases
