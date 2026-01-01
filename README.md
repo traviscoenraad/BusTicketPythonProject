@@ -31,12 +31,12 @@
 
 <ul>
   <li><strong>Use Case 3: View Ticket Categories</strong>
-  <p>The user selects an option to buy a ticket. The system will then display a list of available ticket categories and ask the user to choose one.</p>/li>
+  <p>The user selects an option to buy a ticket. The system will then display a list of available ticket categories and ask the user to choose one.</p></li>
 </ul>
 
 <ul>
   <li><strong>Use Case 4: View Top-Up Options</strong>
-  <p>After selecting a category, the system will then display all available top-up options for that category. This includes price and entitlement details.</p>/li>
+  <p>After selecting a category, the system will then display all available top-up options for that category. This includes price and entitlement details.</p></li>
 </ul>
 
 <ul>
