@@ -11,6 +11,9 @@ import csv
 
 #Create a function for the file reader code
 def loadCategories(categoryList, categoryObjectList):
+    """
+    Loads ticket categories from the CSV file and creates Category objects
+    """
     
     code = 0
     
@@ -70,6 +73,9 @@ def ReadBuyList(list1):
 
 #Creating a function to read the file
 def loadTopUps(topUpList, topUpObjectList):
+    """
+    Loads top-up data from the CSV file and creates TopUp objects.
+    """
 
     code = 0
 

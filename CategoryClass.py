@@ -2,6 +2,9 @@
 
 #Creating a class
 class Category:
+    """
+    Represents a ticket category
+    """
     #Creatig a constructor
     def __init__(self,code,title,description):
         self.__code = code
