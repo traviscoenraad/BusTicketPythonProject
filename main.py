@@ -41,7 +41,7 @@ while True:
     try:
         option = int(input("\nEnter your choice: "))
     except ValueError:
-        print("Please enter a valid number")
+        print("\nInvalid input. Please enter a number 1 - 3.")
         continue
 
     if option == 1:
@@ -65,5 +65,8 @@ while True:
 
         print("\nThank you for using the NCTX Bus Ticket Application")
         break
+
+    else:
+        print("\nInvalid menu option. Please enter option 1, 2 or 3.")
 
  
