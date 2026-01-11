@@ -65,3 +65,20 @@
 
 # Testing
 
+<p>Testing was done throughout the developemnt of the system to check functionality and invalid inputs.</p>
+
+<ul>
+  <li><strong>File Handling Testing</strong>
+  <p>Tested the program to confirm that 'FileNotFoundError' is handled with no crashing for 'mobile_products.csv'.</p></li>
+</ul>
+
+<ul>
+  <li><strong>Menu Testing</strong>
+  <p>Entered non-numerical inputs when selecting menu options to confirm 'ValueError' handling.</p></li>
+</ul>
+
+<ul>
+  <li><strong>Purchase Testing</strong>
+  <p>Purchased multiple tickets in a single session and confirmed that all purchases were written to 'buyList.csv'.</p>
+  <p>Restarted the program to see if prevoius purchases reloaded correctly and were displayed.</p></li>
+</ul>
